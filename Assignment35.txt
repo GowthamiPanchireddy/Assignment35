@@ -1,0 +1,58 @@
+1. Write a function to generate a multiplication table for a given number.
+ANS:-function multiplicationTable(num) {
+    console.log(`Multiplication Table of ${num}`);
+    for (let i = 1; i <= 10; i++) {
+        console.log(`${num} x ${i} = ${num * i}`);
+    }
+}
+
+multiplicationTable(5);
+
+
+2.Write a function that creates an HTML table dynamically.
+ANS:-The function should take rows and columns as input and generate a table.
+EXAMPLE:
+function createTable(rows, cols) {
+    let table = "<table border='1' cellspacing='0' cellpadding='8'>";
+
+    for (let r = 1; r <= rows; r++) {
+        table += "<tr>";
+        for (let c = 1; c <= cols; c++) {
+            table += `<td>Row ${r} Col ${c}</td>`;
+        }
+        table += "</tr>";
+    }
+
+    table += "</table>";
+    return table;
+}
+
+3. Create a function that returns the sum of all numbers in an array.
+ANS:-
+EXAMPLE:function sumArray(arr) {
+    let sum = 0;
+    for (let num of arr) {
+        sum += num;
+    }
+    return sum;
+}
+console.log(sumArray([10, 20, 30, 40]));
+
+
+4. Create a function that prints even numbers from 1 to N.
+EXAMPLE:- function printEven(n) {
+    for (let i = 1; i <= n; i++) {
+        if (i % 2 === 0) {
+            console.log(i);
+        }
+    }
+}
+printEven(20);
+
+5. Create a function that takes a name and returns a greeting message.
+EXAMPLE:-
+function greet(name) {
+    return `Hello, ${name}! Welcome to the JavaScript practice session.`;
+}
+
+console.log(greet("Student"));
